@@ -4,7 +4,7 @@
 
 ## Current status
 
-The website is a front-end prototype. It currently includes a responsive booking-first landing page, rental search fields, basic validation, a search-summary/results layout, vehicle categories and an affiliate disclosure.
+The website is a front-end prototype. It currently includes a responsive booking-first landing page, the four search modes (car, airport, destinations and deals), location autocomplete suggestions, date/time validation, a search-summary panel, mobile navigation and an affiliate disclosure.
 
 **Not connected yet:** live vehicle inventory, provider prices, availability, affiliate tracking links, booking widgets or reservations. The site must never invent prices, offers, availability, ratings or partner approval.
 
@@ -34,7 +34,7 @@ Apply to partner programmes and obtain approval before using their links, widget
 ## Development priorities
 
 1. Enable and verify Pages.
-2. Test the form and accessibility on mobile and desktop.
+2. Test all four search modes, date/time validation, autocomplete and accessibility on mobile and desktop.
 3. Confirm affiliate programme eligibility and approval.
 4. Integrate the first approved partner's authorised link, widget or API.
 5. Build live offer cards and filters from provider data.
