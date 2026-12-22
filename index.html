@@ -23,6 +23,10 @@
     .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.step-num{font-family:Montserrat,sans-serif;font-size:11px;font-weight:900;color:var(--red);letter-spacing:1px}.step h3{font-size:15px;margin:12px 0 8px}.step p{font-size:12px;line-height:1.65;color:#707070;margin:0}
     .closing{background:#191919;color:white;padding:40px;display:flex;align-items:center;justify-content:space-between;gap:25px}.closing h2{font-family:Montserrat,sans-serif;font-size:28px;letter-spacing:-.8px;margin:0 0 7px}.closing p{font-size:12px;color:#ccc;margin:0}.closing a{background:var(--red);color:white;padding:14px 20px;font-size:12px;font-weight:800;white-space:nowrap}
     footer{background:#101010;color:#fff;padding:42px 0 22px}.footer-main{display:flex;justify-content:space-between;gap:40px;padding-bottom:30px}.footer-brand p{max-width:300px;color:#aaa;font-size:11px;line-height:1.7}.footer-links{display:flex;gap:65px}.footer-links strong{font-size:11px}.footer-links a{display:block;color:#aaa;font-size:11px;margin-top:12px}.footer-bottom{border-top:1px solid #333;padding-top:18px;display:flex;justify-content:space-between;gap:20px;color:#999;font-size:10px;line-height:1.6}
+
+    .results-panel{display:none;margin-top:18px;border:1px solid #e1e1e1;background:#fff;padding:22px}.results-panel.visible{display:block}.results-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;border-bottom:1px solid #e8e8e8;padding-bottom:17px}.results-head h3{font-family:Montserrat,sans-serif;font-size:20px;margin:5px 0}.results-head p{font-size:11px;color:#777;margin:0}.status-pill{display:inline-flex;align-items:center;gap:7px;background:#fff4e8;color:#8b4b08;border:1px solid #f1d4b1;padding:8px 10px;font-size:10px;font-weight:800;white-space:nowrap}.status-pill:before{content:"";width:7px;height:7px;border-radius:50%;background:#d8872d}.trip-summary{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.trip-chip{background:#f4f4f4;padding:8px 10px;font-size:10px;color:#444}.results-layout{display:grid;grid-template-columns:210px 1fr;gap:22px;margin-top:20px}.filter-box{border:1px solid #e6e6e6;padding:15px;height:max-content}.filter-box h4{font-size:12px;margin:0 0 12px}.filter-box label{display:flex;align-items:center;gap:8px;font-size:11px;color:#555;margin:11px 0}.filter-box input{accent-color:var(--red)}.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.category-card{border:1px solid #e2e2e2;padding:15px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}.category-card .car-icon{font-size:28px;color:var(--red)}.category-card strong{font-size:12px}.category-card small{font-size:10px;line-height:1.5;color:#777}.provider-empty{margin-top:16px;background:#f7f7f7;border-left:3px solid var(--red);padding:16px}.provider-empty strong{display:block;font-size:12px;margin-bottom:5px}.provider-empty p{font-size:11px;line-height:1.6;color:#666;margin:0}.results-note{font-size:10px;color:#777;line-height:1.6;margin:14px 0 0}
+    @media(max-width:680px){.results-panel{padding:16px 12px}.results-head{display:block}.status-pill{margin-top:12px}.results-layout{grid-template-columns:1fr;gap:13px}.category-grid{grid-template-columns:1fr 1fr}.category-card{min-height:135px;padding:12px}.filter-box{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.filter-box h4{grid-column:span 2}}
+
     @media(max-width:980px){.nav{gap:20px}.navlinks{gap:14px}.form-grid{grid-template-columns:repeat(2,1fr)}.location,.return-location{grid-column:span 2}.booking-position{margin-top:-95px}}
     @media(max-width:680px){.wrap{width:calc(100% - 30px)}.utility{height:31px}.utility .right{display:none}.nav{height:66px}.brand{font-size:20px}.brand-symbol{width:33px;height:33px}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px 22px;border-bottom:1px solid #ddd;box-shadow:0 8px 12px #00000012;flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.navright .login,.navright .join{display:none}.menu-toggle{display:block;margin-left:auto}.hero{min-height:500px;background-position:60% center}.hero-content{padding:52px 0 130px}.hero h1{font-size:41px;letter-spacing:-1.7px}.hero p{font-size:14px}.booking-position{margin-top:-104px}.booking{padding:19px 16px}.booking-top{display:block}.booking-top p{margin-top:6px}.form-grid{grid-template-columns:1fr 1fr;gap:12px}.location,.return-location{grid-column:span 2}.inputbox{height:45px;padding:0 9px}.inputbox input,.inputbox select{font-size:12px}.options-row{gap:12px}.form-actions{display:block}.primary{width:100%}.fineprint{margin-top:10px}.trustgrid{grid-template-columns:1fr;gap:16px;padding:20px 0}.section{padding:50px 0}.section-head{display:block}.section-head p{margin-top:12px}.benefit-grid,.steps{grid-template-columns:1fr;gap:12px}.places{grid-template-columns:1fr 1fr;gap:10px}.place,.place.dublin{height:185px;min-height:185px}.place:first-child{grid-column:span 2}.place h3{font-size:20px}.closing{display:block;padding:28px 22px}.closing a{display:inline-block;margin-top:19px}.footer-main{display:block}.footer-links{margin-top:24px;gap:40px}.footer-bottom{display:block}}
   </style>
@@ -62,6 +66,29 @@
         </form>
       </div>
     </section>
+
+      <section class="results-panel" id="searchResults" aria-live="polite">
+        <div class="results-head"><div><div class="eyebrow">Your journey details</div><h3>Explore your rental options</h3><p>Your search details are ready. Here is the vehicle-category experience.</p></div><span class="status-pill">Live partner inventory not connected</span></div>
+        <div class="trip-summary" id="tripSummary"></div>
+        <div class="results-layout">
+          <aside class="filter-box"><h4>REFINE YOUR SEARCH</h4>
+            <label><input type="checkbox" checked disabled> Automatic transmission</label>
+            <label><input type="checkbox" disabled> Unlimited mileage</label>
+            <label><input type="checkbox" disabled> Electric vehicles</label>
+            <label><input type="checkbox" disabled> Airport collection</label>
+          </aside>
+          <div>
+            <div class="category-grid">
+              <article class="category-card"><span class="car-icon">🚗</span><strong>Mini & economy</strong><small>Compact choices for city driving and shorter journeys.</small></article>
+              <article class="category-card"><span class="car-icon">🚙</span><strong>Compact & family</strong><small>Flexible space for passengers and everyday luggage.</small></article>
+              <article class="category-card"><span class="car-icon">🚘</span><strong>SUV & premium</strong><small>Explore larger vehicles and premium categories.</small></article>
+            </div>
+            <div class="provider-empty"><strong>Real vehicle offers will appear here after provider integration.</strong><p>We will only display actual vehicles, prices, availability and rental terms returned by a connected rental partner. No sample prices or invented availability are shown.</p></div>
+            <p class="results-note">CICAN RENTALS is preparing its partner search connection. Final vehicle details, deposit requirements, insurance options and booking conditions must be confirmed on the rental provider's website.</p>
+          </div>
+        </div>
+      </section>
+
     <section class="trustbar"><div class="wrap trustgrid">
       <div class="trustitem"><span class="trusticon">✓</span><div><strong>Compare with clarity</strong><small>Understand the options before you choose.</small></div></div>
       <div class="trustitem"><span class="trusticon">⌖</span><div><strong>Airport and city pick-ups</strong><small>Plan collection around your journey.</small></div></div>
@@ -104,6 +131,9 @@
     document.querySelectorAll('[data-location]').forEach(card=>card.addEventListener('click',()=>{$('pickup').value=card.dataset.location}));
     $('menuToggle').addEventListener('click',()=>{const open=$('navlinks').classList.toggle('open');$('menuToggle').setAttribute('aria-expanded',String(open));$('menuToggle').setAttribute('aria-label',open?'Close navigation':'Open navigation')});
     $('rentalForm').addEventListener('submit',e=>{e.preventDefault();const location=$('pickup').value.trim();const end=returnDate.value;const start=pickupDate.value;if(!location){$('feedback').textContent='Enter a pick-up location to continue.';$('pickup').focus();return}if(!start||!end||end<start||(end===start&&$('returnTime').value<=$('pickupTime').value)){$('feedback').textContent='Choose a return date and time after your pick-up.';return}if(oneWay.checked&&!dropoff.value.trim()){$('feedback').textContent='Enter the location where you will return the car.';dropoff.focus();return}$('feedback').textContent='Your trip details are valid. Live vehicle results and partner booking links will appear here once the rental feed is connected.'});
+
+    $('rentalForm').addEventListener('submit',()=>{const location=$('pickup').value.trim();const start=pickupDate.value;const end=returnDate.value;if(!location||!start||!end||end<start||(end===start&&$('returnTime').value<=$('pickupTime').value)||(oneWay.checked&&!dropoff.value.trim()))return;const panel=$('searchResults');const parts=[['PICK-UP',location],['RETURN',oneWay.checked?dropoff.value.trim():location],['COLLECT',start+' · '+$('pickupTime').value],['RETURN DATE',end+' · '+$('returnTime').value],['DRIVER AGE',$('driverAge').selectedOptions[0].textContent]];$('tripSummary').innerHTML=parts.map(([k,v])=>'<span class="trip-chip"><b>'+k+'</b> · '+String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'</span>').join('');panel.classList.add('visible');panel.scrollIntoView({behavior:'smooth',block:'start'});});
+
     $('year').textContent=new Date().getFullYear();
   </script>
 </body>
