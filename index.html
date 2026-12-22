@@ -70,11 +70,12 @@
     </section>
 
       <section class="results-panel" id="searchResults" aria-live="polite">
-        <div class="results-head"><div><div class="eyebrow">Your journey details</div><h3>Explore your rental options</h3><p>Your search details are ready. Here is the vehicle-category experience.</p></div><span class="status-pill">Live partner inventory not connected</span></div>
+        <div class="results-head"><div><div class="eyebrow">Your journey details</div><h3>Explore your rental options</h3><p>Your search details are ready. Explore the vehicle categories below.</p></div><span class="status-pill">Live partner inventory not connected</span></div>
         <div class="trip-summary" id="tripSummary"></div>
         <div class="results-layout">
-          <aside class="filter-box"><h4>REFINE YOUR SEARCH</h4>
-            <label><input type="checkbox" checked disabled> Automatic transmission</label>
+          <aside class="filter-box"><h4>PLANNED SEARCH FILTERS</h4>
+            <p class="results-note">These filters will become selectable when live partner inventory is connected.</p>
+            <label><input type="checkbox" disabled> Automatic transmission</label>
             <label><input type="checkbox" disabled> Unlimited mileage</label>
             <label><input type="checkbox" disabled> Electric vehicles</label>
             <label><input type="checkbox" disabled> Airport collection</label>
@@ -140,10 +141,10 @@
       e.preventDefault();
       const location=$('pickup').value.trim(),startDate=pickupDate.value,endDate=returnDate.value;
       if(!location){$('feedback').textContent='Enter a pick-up location to continue.';$('pickup').focus();return}
-      if(!startDate||!endDate||endDate<startDate||(endDate===startDate&&$('returnTime').value<=$('pickupTime').value)){$('feedback').textContent='Choose a return date and time after your pick-up.';return}
+      if(!startDate||!endDate||startDate<pickupDate.min||endDate<=startDate){$('feedback').textContent='Choose a pick-up date from today and a return date at least one day later.';return}
       if(oneWay.checked&&!dropoff.value.trim()){$('feedback').textContent='Enter the location where you will return the car.';dropoff.focus();return}
       $('feedback').textContent='Your trip details are valid. Live vehicle results and partner booking links will appear here once the rental feed is connected.';
-      const parts=[['PICK-UP',location],['RETURN',oneWay.checked?dropoff.value.trim():location],['COLLECT',startDate+' · '+$('pickupTime').value],['RETURN DATE',endDate+' · '+$('returnTime').value],['DRIVER AGE',$('driverAge').selectedOptions[0].textContent]];
+      const parts=[['PICK-UP',location],['RETURN',oneWay.checked?dropoff.value.trim():location],['COLLECT',startDate+' · '+$('pickupTime').value],['RETURN DATE',endDate+' · '+$('returnTime').value],['DRIVER AGE',$('driverAge').selectedOptions[0].textContent],['RESIDENCY',$('residency').value]];
       $('tripSummary').innerHTML=parts.map(([k,v])=>'<span class="trip-chip"><b>'+k+'</b> · '+String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'</span>').join('');
       $('searchResults').classList.add('visible');
       $('searchResults').scrollIntoView({behavior:'smooth',block:'start'});
