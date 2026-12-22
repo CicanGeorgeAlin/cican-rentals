@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">CICAN RENTALS</title><desc id="desc">CICAN RENTALS automotive and airport travel logo in red, white and black.</desc>
+<defs><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff454b"/><stop offset=".55" stop-color="#e00012"/><stop offset="1" stop-color="#a9000b"/></linearGradient><linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aeb6c1"/></linearGradient></defs>
+<rect width="1200" height="360" rx="26" fill="#080808"/>
+<path d="M42 190C110 38 310 18 510 42" fill="none" stroke="url(#red)" stroke-width="15" stroke-linecap="round"/>
+<g fill="none" stroke="url(#silver)" stroke-width="8" stroke-linejoin="round">
+<path d="M80 200l35-62q13-22 41-29l86-22q26-7 54-7h118q34 0 60 11l77 33q22 10 34 31l27 45"/>
+<path d="M104 198h487l-20 44H126z" />
+<path d="M176 111l39-31h190l43 31" stroke-width="6"/>
+<path d="M132 177l62-16h69m164 0h75l54 16" stroke-width="5"/>
+</g>
+<path d="M145 196h76m268 0h78" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+<path d="M228 242l-12 30m286-30 12 30" stroke="#d71920" stroke-width="8"/>
+<g fill="url(#silver)"><path d="M760 68l90-17 72-36 17 10-53 53 24 48-13 9-43-42-67 13z"/><path d="M1052 150h12v-36h-12zm-17-40h46l-6-21h-34zM1042 158h32v9h-32z"/></g>
+<path d="M780 80q110 6 220 65" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/>
+<text x="650" y="185" text-anchor="middle" fill="#fff" font-family="Montserrat,Arial,sans-serif" font-size="118" font-weight="900" letter-spacing="3">CICAN</text>
+<rect x="390" y="204" width="520" height="75" rx="14" fill="url(#red)"/>
+<text x="650" y="260" text-anchor="middle" fill="#fff" font-family="Montserrat,Arial,sans-serif" font-size="55" font-weight="800" letter-spacing="14">RENTALS</text>
+<text x="650" y="321" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">CAR RENTAL  •  AIRPORT RENTALS  •  IRELAND  •  EUROPE</text>
+</svg>
