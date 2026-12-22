@@ -13,6 +13,7 @@ The website is a front-end prototype. It currently includes a responsive booking
 - Official brand: **CICAN RENTALS**
 - Repository: https://github.com/CicanGeorgeAlin/cican-rentals
 - Design direction: red, white and black; booking-first; mobile responsive; original CICAN identity and implementation.
+- Primary brand artwork: `assets/cican-rentals-logo.svg`; the website header and footer use this scalable logo asset.
 - Avis and other rental sites are usability references only. CICAN RENTALS is independent and is not affiliated with or endorsed by them unless a formal agreement establishes that relationship.
 
 ## GitHub Pages
