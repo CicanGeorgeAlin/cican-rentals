@@ -4,7 +4,7 @@
 
 ## Current status
 
-The website is a front-end prototype. It currently includes a responsive booking-first landing page, the four search modes (car, airport, destinations and deals), location autocomplete suggestions, date/time validation, a search-summary panel, mobile navigation and an affiliate disclosure.
+The website is a front-end prototype. It currently includes a booking-first landing page, four search modes (car, airport, destinations and deals), location suggestions, date/time validation, a search-summary panel, mobile navigation and an affiliate disclosure.
 
 **Not connected yet:** live vehicle inventory, provider prices, availability, affiliate tracking links, booking widgets or reservations. The site must never invent prices, offers, availability, ratings or partner approval.
 
@@ -12,20 +12,16 @@ The website is a front-end prototype. It currently includes a responsive booking
 
 - Official brand: **CICAN RENTALS**
 - Repository: https://github.com/CicanGeorgeAlin/cican-rentals
-- Design direction: red, white and black; booking-first; mobile responsive; original CICAN identity and implementation.
-- Primary brand artwork: `assets/cican-rentals-logo.svg`; the website header and footer use this scalable logo asset.
+- Design direction: red, white and black; booking-first; mobile-responsive; original CICAN identity and implementation.
+- The website header uses the text brand **CICAN RENTALS**, not a graphic logo. The SVG artwork in `assets/cican-rentals-logo.svg` is a retained brand asset and is not currently used in the header or footer.
+- `cican-mark.svg` is used as the browser favicon.
 - Avis and other rental sites are usability references only. CICAN RENTALS is independent and is not affiliated with or endorsed by them unless a formal agreement establishes that relationship.
 
 ## GitHub Pages
 
-A deployment workflow is included at `.github/workflows/pages.yml`.
+The GitHub Actions Pages deployment workflow is configured in `.github/workflows/pages.yml`. The latest website commit `6a889167bc4ce6023a7604e79cf4b79e9b7aa00f` completed both deployment workflows successfully.
 
-1. Open repository **Settings → Pages**.
-2. Select **GitHub Actions** as the build and deployment source if it is not already selected.
-3. Check **Actions** for a successful Pages deployment.
-4. Verify the published site at https://cicangeorgealin.github.io/cican-rentals/
-
-A workflow file does not prove that Pages is enabled or that deployment succeeded.
+Published site: https://cicangeorgealin.github.io/cican-rentals/
 
 ## Affiliate integration rules
 
@@ -33,13 +29,12 @@ Apply to partner programmes and obtain approval before using their links, widget
 
 ## Development priorities
 
-1. Enable and verify Pages.
-2. Test all four search modes, date/time validation, autocomplete and accessibility on mobile and desktop.
-3. Confirm affiliate programme eligibility and approval.
-4. Integrate the first approved partner's authorised link, widget or API.
-5. Build live offer cards and filters from provider data.
-6. Add analytics and consent controls only after the actual services and legal requirements are known.
-7. Test the full referral-to-booking journey.
+1. Complete functional and responsive QA for all four search modes, date/time validation, location suggestions, mobile navigation and accessibility on mobile and desktop.
+2. Confirm affiliate programme eligibility and written approval for the first partner.
+3. Integrate the first approved partner's authorised link, widget or API.
+4. Build live offer cards and filters from provider data.
+5. Add analytics and consent controls only after the actual services and legal requirements are known.
+6. Test the full referral-to-booking journey.
 
 ## Legal pages
 
