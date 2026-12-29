@@ -36,6 +36,13 @@ Apply to partner programmes and obtain approval before using their links, widget
 5. Add analytics and consent controls only after the actual services and legal requirements are known.
 6. Test the full referral-to-booking journey.
 
+## Publisher identity and contact
+
+- Public About page: `about.html`
+- Public Contact page: `contact.html`
+- Public contact email: `george.cican@gmail.com` (published with the founder's approval).
+- The public email is a contact route, not a substitute for confirming the operator's full legal identity and legal obligations.
+
 ## Legal pages
 
 `privacy.html` and `terms.html` are working drafts. Confirm the operator's legal identity, contact details, hosting/data flows and actual partner integrations, then obtain appropriate review before commercial launch.
