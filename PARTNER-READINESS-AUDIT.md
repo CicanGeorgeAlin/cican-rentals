@@ -76,7 +76,7 @@ Enterprise's decline email listed several possible reasons and did not identify 
 ## Partner status (as reported by the founder)
 
 - Enterprise Rent-A-Car UK / Impact programme: declined for this marketing channel at this time. The decline email listed possible reasons but did not specify the actual reason.
-- DiscoverCars: application confirmation received; status under review.
+- DiscoverCars.com: **affiliate account approved and activated**, evidenced by the founder's welcome email and affiliate dashboard screenshots dated 29 December 2026. Affiliate ID `cican`; general tracked referral link supplied. The website now includes a disclosed outbound hand-off. This does not mean API/widget access, live inventory, or prefilled searches have been activated.
 - Impact.com marketplace publisher application: screenshot showed “In Review”. This is a marketplace-level application status and is not the same as approval by any individual advertiser.
 
 ## Release rule
