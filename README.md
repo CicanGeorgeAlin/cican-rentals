@@ -27,6 +27,8 @@ Published site: https://cicangeorgealin.github.io/cican-rentals/
 
 Apply to partner programmes and obtain approval before using their links, widgets, APIs, logos or creative assets. Check regional eligibility and current terms. Integrations must use approved tracking methods, show genuine provider-supplied offers and explain that the rental agreement is with the provider.
 
+**Active affiliate account:** DiscoverCars.com has approved the CICAN affiliate account (affiliate ID `cican`). The general approved tracking link is `https://www.discovercars.com/?a_aid=cican`. The homepage now provides a clearly disclosed outbound hand-off after a visitor prepares a search. It does not claim to transfer search fields or show live DiscoverCars inventory. See `DISCOVERCARS-ACTIVATION.md` for the activation evidence, restrictions and remaining checks.
+
 ## Development priorities
 
 1. Complete functional and responsive QA for all four search modes, date/time validation, location suggestions, mobile navigation and accessibility on mobile and desktop.
