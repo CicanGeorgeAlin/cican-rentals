@@ -11,6 +11,7 @@ This register is deliberately evidence-based. Update each status only after chec
 | Provider / programme | Current known position | Evidence still required | Next action |
 |---|---|---|---|
 | Avis | Previously explored as a rental affiliate opportunity; approval is not established by that exploration | Application/account status, Ireland coverage, traffic rules, commission terms, approved tracking method and available technical integration | Check the existing Avis correspondence/account first |
+| DiscoverCars.com | **Approved / active affiliate account**; founder supplied welcome email and dashboard screenshots on 29 December 2026. Affiliate ID `cican`; general tracked link issued. | Confirm CICAN RENTALS is listed as the approved promotional website, review account-specific terms, verify permitted organic traffic sources and test reporting attribution. | First active comparison-partner hand-off is now implemented on the search summary panel; no live inventory or prefilled search is claimed. |
 | Other rental affiliate programmes | No current approval confirmed in this repository baseline | Programme identity, approval, country coverage, tracking and terms | Add only after a concrete application or partner response |
 | Aggregator / comparison providers | Candidates for research, not confirmed partners | Official programme availability, API/widget access, permitted markets, data rights, attribution and support | Compare against the criteria below |
 
