@@ -4,9 +4,9 @@
 
 ## Current status
 
-The website is a front-end prototype. It currently includes a booking-first landing page, four search modes (car, airport, destinations and deals), location suggestions, date/time validation, a search-summary panel, mobile navigation and an affiliate disclosure.
+The website is a front-end prototype. It currently includes a booking-first landing page, four search modes (car, airport, destinations and deals), location suggestions, date/time validation, an exact driver-age field, a copyable trip-summary hand-off, mobile navigation and an affiliate disclosure.
 
-**Not connected yet:** live vehicle inventory, provider prices, availability, affiliate tracking links, booking widgets or reservations. The site must never invent prices, offers, availability, ratings or partner approval.
+**Not connected yet:** live vehicle inventory, provider prices, availability, a dynamic DiscoverCars search hand-off, booking widgets, Search API or reservations. The current hand-off copies the customer's search summary and opens the approved general affiliate URL; the customer must re-enter the details on DiscoverCars. The site must never invent prices, offers, availability, ratings or partner approval.
 
 ## Brand and design
 
