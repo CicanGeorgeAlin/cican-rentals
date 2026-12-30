@@ -11,6 +11,7 @@
 - Added a DiscoverCars outbound hand-off to the existing search-summary panel in `index.html`.
 - The CTA opens the exact general affiliate link supplied in the account dashboard.
 - The link is marked `rel="sponsored nofollow noopener"` and opens in a new tab.
+- The search form now collects an exact driver age (rather than a broad age band) and provides a copyable trip summary beside the affiliate hand-off.
 - The message explains that search details are **not** automatically transferred and must be entered again on DiscoverCars.
 - The affiliate disclosure is placed directly beside the CTA.
 - README, partner register and readiness audit now record the approved account.
@@ -18,7 +19,7 @@
 ## What this integration does not do
 
 - It does not retrieve or display live DiscoverCars inventory, prices, vehicle ratings or availability.
-- It does not prefill pickup, drop-off, dates, driver age or vehicle category.
+- It does not prefill pickup, drop-off, dates, driver age or vehicle category; the copy button only places a human-readable summary on the visitor's clipboard.
 - It does not embed a booking widget or call an API.
 - It does not accept payments, create reservations or provide rental customer support.
 - It does not use DiscoverCars logos, banners or other creative assets.
